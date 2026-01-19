@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1768219583
+icon.svg::CompressedTexture2D::973657469950098140::1768213918::1768214023::1::::<><><>0<>0<>ba6d4c948b7c5c0386255635e5cb969a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+test.tscn::PackedScene::789631008253640443::1768218718::0::1::::<><><>0<>0<><>::uid://c4y0jxybyxpn3::::res://metal_door___practice_model_-_yadira/scene.gltf
+::res://bin/::1768214208
+main.gdextension::GDExtension::4280659420749085471::1768214208::0::1::::<><><>0<>0<><>::
+::res://bin/libgdexample.macos.template_debug.framework/::1768218684
+::res://metal_door___practice_model_-_yadira/::1768216225
+license.txt::TextFile::-1::1767527700::0::1::::<><><>0<>0<><>::
+scene.gltf::PackedScene::6859398141141670122::1767527714::1768216225::1::::<><><>0<>0<>2dd15fb8ec79b169135d016b30de827b<>res://.godot/imported/scene.gltf-c32829fa03e843f2687f96de516b4255.scn::uid://nong6ns5ddpa::::res://metal_door___practice_model_-_yadira/textures/Scene_-_Root_baseColor.png<>uid://dacvu7gwfblrl::::res://metal_door___practice_model_-_yadira/textures/Scene_-_Root_metallicRoughness.png<>uid://c8i4nx008ygow::::res://metal_door___practice_model_-_yadira/textures/Scene_-_Root_normal.png
+::res://metal_door___practice_model_-_yadira/textures/::1768216226
+Scene_-_Root_baseColor.png::CompressedTexture2D::942157940685012738::1767527706::1768216226::1::::<><><>0<>0<>7f53ecb461262dd301eb558eadca917c<>res://.godot/imported/Scene_-_Root_baseColor.png-0b91e1ae0fec6e5b92339f8af2756a7b.s3tc.ctex::
+Scene_-_Root_metallicRoughness.png::CompressedTexture2D::7164703270335961105::1767527710::1768216226::1::::<><><>0<>0<>8d718b863ea2c341f7f0c8b75f085e91<>res://.godot/imported/Scene_-_Root_metallicRoughness.png-9254233a38b31253d5c561b6a9a220c3.s3tc.ctex::
+Scene_-_Root_normal.png::CompressedTexture2D::7107373485422839226::1767527714::1768216226::1::::<><><>0<>0<>2532c1da1c7fe6b3566a5223ec5a7759<>res://.godot/imported/Scene_-_Root_normal.png-e162b413890df79a8292313dcc8e017b.s3tc.ctex::

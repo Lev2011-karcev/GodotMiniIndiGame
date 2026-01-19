@@ -1,0 +1,9 @@
+MeshInstance3D
+CollisionShape3D
+Area
+Area3D
+DirectionalLight3D
+Camera3D
+SpringArm3D
+StaticBody3D
+Player
